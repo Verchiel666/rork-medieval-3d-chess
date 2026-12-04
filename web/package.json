@@ -89,6 +89,9 @@
     "vitest": "4.1.12",
     "vitest-browser-react": "2.3.0"
   },
+  "overrides": {
+    "postcss-selector-parser": "6.1.6"
+  },
   "engines": {
     "node": ">=20.19"
   }
